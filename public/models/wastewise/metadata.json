@@ -1,0 +1,1 @@
+{"tfjsVersion":"1.7.4","tmVersion":"2.4.19","packageVersion":"0.8.4-alpha2","packageName":"@teachablemachine/image","timeStamp":"2026-12-07T17:18:36.923Z","userMetadata":{},"modelName":"tm-my-image-model","labels":["plastic","paper","cardboard","glass","metal","organic","e-waste"],"imageSize":224}
